@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-color: antiquewhite;
+}
+/* click me btn */
+.click {
+    margin: 40px;
+}
+
+.click > button {
+    background-color: rgb(207, 99, 99);
+    padding: 10px;
+    border: solid rgb(100, 7, 7) 2px;
+    border-radius: 20px;
+    font-size: larger;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: italic;
+    cursor: pointer;
+}
+
+.click > button.active {
+    display: block;
+}
+
+ /* oustide click */
+.overlay {
+    background-color: antiquewhite;
+    margin: 20px;
+    padding: 30px 10px;
+    border-radius: 6px;
+    display: none;
+    flex-direction: column;
+}
+.overlay.active{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* contect */
+.headBtn{
+    display: flex;
+    justify-content: space-between;
+    background-color:     rgb(236, 116, 116);
+    padding: 20px 10px;
+    
+    
+}
+.headBtn h1{
+    background-color:   rgb(236, 116, 116);
+    display: flex;
+}
+
+/* closing button */
+.cBtn{
+    background-color:rgb(199, 163, 120);
+    padding: 6px 8px;
+    font-size: large;
+    border: solid black 2px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.cBtn.active{
+    display: block;
+}
+
+/* cancel btn */
+.overlay > button{
+    padding: 5px;
+    background-color: rgb(199, 163, 120);
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: large;
+    cursor: pointer;
+}
+.cancel.active{
+    display: block;
+}
+button:hover{
+    color: white;
+   
+}
+.btnBox{
+    background-color:  rgb(236, 116, 116);
+      display: flex;
+    gap: 15px;
+    padding: 10px 61px;  
+}
+.btnBox >button{
+background-color: rgb(199, 163, 120);
+    border-radius: 6px;
+      padding: 10px 20px;  
+    font-weight: bold;
+    font-size: large;
+    cursor: pointer;
+  
+}
